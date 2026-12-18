@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hilton Mendoza | Hilton Kent - Biografía Oficial</title>
+<meta name="description" content="Conoce a Hilton Mendoza, Hilton Kent, barbero nicaragüense, futuro artista de trap y emprendedor en California.">
+<meta name="robots" content="index, follow">
+<style>
+body {
+background: #080808;
+color: #ffffff;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 60px 25px;
+text-align: center;
+}
+h1 {
+font-size: 44px;
+letter-spacing: 4px;
+}
+h2 { color: #c5a46d; }
+p {
+max-width: 700px;
+margin: 25px auto;
+line-height: 1.9;
+color: #cccccc;
+}
+a {
+display: inline-block;
+padding: 15px 30px;
+border: 1px solid #c5a46d;
+color: #ffffff;
+text-decoration: none;
+}
+footer {
+margin-top: 60px;
+color: #888888;
+}
+</style>
+</head>
+<body>
+
+<p>NICARAGUA — LOS ÁNGELES, CALIFORNIA</p>
+
+<h1>HILTON MENDOZA</h1>
+<h2>HILTON KENT</h2>
+
+<p>BARBERO | FUTURO ARTISTA DE TRAP | EMPRENDEDOR</p>
+
+<h2>MI HISTORIA</h2>
+
+<p>Hilton Mendoza, conocido artísticamente como Hilton Kent, nació en Ciudad Sandino, Managua, Nicaragua. Desde los 12 años inició su camino en la barbería, desarrollando su talento, disciplina y mentalidad de superación.</p>
+
+<p>Actualmente reside en el área de Los Ángeles, California, Estados Unidos, donde trabaja como barbero mientras persigue su sueño de convertirse en un artista profesional de trap y empresario.</p>
+
+<p>Sus raíces nicaragüenses, su ambición, su perseverancia y su fe en Dios definen su identidad. Su visión es construir un legado a través de la música, la moda y los negocios, sin olvidar jamás de dónde viene.</p>
+
+<h2>EXCLUSIVE</h2>
+
+<p>Su proyecto de moda urbana, inspirado en la autenticidad, la exclusividad y la expresión personal.</p>
+
+<h2>DE NICARAGUA PARA EL MUNDO</h2>
+
+<p>Mi historia apenas comienza. Siempre Dios.</p>
+
+<a href="https://www.instagram.com/hiltonkent_/">
+INSTAGRAM
+</a>
+
+<footer>© 2026 Hilton Mendoza | Hilton Kent</footer>
+
+</body>
+</html>
